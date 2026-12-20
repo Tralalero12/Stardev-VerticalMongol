@@ -1,6 +1,5 @@
 # 星露谷物语 · 传统蒙古文竖排
 
-献给想用母语在星露谷种田的额吉、阿爸和老乡们。
 
 **[下载蒙文 MOD · 013](https://raw.githubusercontent.com/Tralalero12/Stardev-VerticalMongol/HEAD/Stardev-VerticalMongol-013-Win64.zip)**　｜　[下载 SMAPI 4.3.2 运行文件](https://raw.githubusercontent.com/Tralalero12/Stardev-VerticalMongol/HEAD/SMAPI-4.3.2-Windows.zip)　｜　[SMAPI 官方安装包](https://github.com/Pathoschild/SMAPI/releases/tag/4.3.2)
 
